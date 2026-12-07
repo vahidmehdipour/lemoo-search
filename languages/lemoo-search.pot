@@ -1,0 +1,157 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Lemoo Search 3.1.0\n"
+"Report-Msgid-Bugs-To: https://vahidzmp.wordpress.com\n"
+"POT-Creation-Date: 2026-11-03 12:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: lemoo-search\n"
+
+#: lemoo-search.php
+msgid "Lemoo Search: WooCommerce is not installed — search will only work on posts and pages."
+msgstr ""
+
+#: lemoo-search.php
+msgid "Settings"
+msgstr ""
+
+#: lemoo-search.php
+msgid "Search for products..."
+msgstr ""
+
+#: lemoo-search.php
+msgid "Search"
+msgstr ""
+
+#: lemoo-search.php
+msgid "Clear"
+msgstr ""
+
+#: lemoo-search.php
+msgid "No results found"
+msgstr ""
+
+#: lemoo-search.php
+msgid "SKU:"
+msgstr ""
+
+#: settings-page.php
+msgid "Lemoo Search Settings"
+msgstr ""
+
+#: settings-page.php
+msgid "Lemoo Search"
+msgstr ""
+
+#: settings-page.php
+msgid "Customize the appearance and behavior of live search."
+msgstr ""
+
+#: settings-page.php
+msgid "🎨 Colors"
+msgstr ""
+
+#: settings-page.php
+msgid "Primary color"
+msgstr ""
+
+#: settings-page.php
+msgid "Text color"
+msgstr ""
+
+#: settings-page.php
+msgid "Placeholder color"
+msgstr ""
+
+#: settings-page.php
+msgid "Border color"
+msgstr ""
+
+#: settings-page.php
+msgid "Background color"
+msgstr ""
+
+#: settings-page.php
+msgid "📐 Dimensions"
+msgstr ""
+
+#: settings-page.php
+msgid "Border radius (px)"
+msgstr ""
+
+#: settings-page.php
+msgid "Input height (px)"
+msgstr ""
+
+#: settings-page.php
+msgid "Font size (px)"
+msgstr ""
+
+#: settings-page.php
+msgid "Max width (px)"
+msgstr ""
+
+#: settings-page.php
+msgid "⚙️ Behavior"
+msgstr ""
+
+#: settings-page.php
+msgid "Columns"
+msgstr ""
+
+#: settings-page.php
+msgid "1 column"
+msgstr ""
+
+#: settings-page.php
+msgid "2 columns"
+msgstr ""
+
+#: settings-page.php
+msgid "3 columns"
+msgstr ""
+
+#: settings-page.php
+msgid "Max results"
+msgstr ""
+
+#: settings-page.php
+msgid "Minimum characters"
+msgstr ""
+
+#: settings-page.php
+msgid "Delay (ms)"
+msgstr ""
+
+#: settings-page.php
+msgid "🏷 Display information"
+msgstr ""
+
+#: settings-page.php
+msgid "Show SKU"
+msgstr ""
+
+#: settings-page.php
+msgid "Show price"
+msgstr ""
+
+#: settings-page.php
+msgid "Enabled"
+msgstr ""
+
+#: settings-page.php
+msgid "💡 Shortcode:"
+msgstr ""
+
+#: settings-page.php
+msgid "📄 Content types"
+msgstr ""
+
+#: settings-page.php
+msgid "Choose which content types the live search should search. If none are selected, only products will be searched by default."
+msgstr ""
+
+#: settings-page.php
+msgid "💾 Save settings"
+msgstr ""
